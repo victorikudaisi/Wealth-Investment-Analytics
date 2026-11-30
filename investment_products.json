@@ -1,0 +1,218 @@
+[
+  {
+    "Product_ID": "TB-91D-2026",
+    "asset_class": "TBILLS",
+    "product_name": "91-Day Nigerian Treasury Bill",
+    "interest_rate_pa": 17.85,
+    "nav_per_unit": null,
+    "maturity_date": "2026-12-10"
+  },
+  {
+    "Product_ID": "TB-182D-2026",
+    "asset_class": "TBILLS",
+    "product_name": "182-Day Nigerian Treasury Bill",
+    "interest_rate_pa": 18.4,
+    "nav_per_unit": null,
+    "maturity_date": "2027-03-18"
+  },
+  {
+    "Product_ID": "TB-364D-2025",
+    "asset_class": "TBILLS",
+    "product_name": "364-Day Nigerian Treasury Bill",
+    "interest_rate_pa": 19.2,
+    "nav_per_unit": null,
+    "maturity_date": "2026-11-05"
+  },
+  {
+    "Product_ID": "TB-91D-2025B",
+    "asset_class": "TBILLS",
+    "product_name": "91-Day Nigerian Treasury Bill (Nov Series)",
+    "interest_rate_pa": 17.55,
+    "nav_per_unit": null,
+    "maturity_date": "2026-01-22"
+  },
+  {
+    "Product_ID": "FI-FGNBOND-27",
+    "asset_class": "FIXED_INCOME",
+    "product_name": "FGN Bond 2027 Series",
+    "interest_rate_pa": 16.25,
+    "nav_per_unit": null,
+    "maturity_date": "2027-04-15"
+  },
+  {
+    "Product_ID": "FI-FGNBOND-30",
+    "asset_class": "FIXED_INCOME",
+    "product_name": "FGN Bond 2030 Series",
+    "interest_rate_pa": 15.9,
+    "nav_per_unit": null,
+    "maturity_date": "2030-06-30"
+  },
+  {
+    "Product_ID": "FI-CORP-DANGOTE",
+    "asset_class": "FIXED_INCOME",
+    "product_name": "Dangote Cement Corporate Bond",
+    "interest_rate_pa": 17.1,
+    "nav_per_unit": null,
+    "maturity_date": "2028-09-01"
+  },
+  {
+    "Product_ID": "FI-CORP-FBN",
+    "asset_class": "FIXED_INCOME",
+    "product_name": "FBN Fixed Income Note",
+    "interest_rate_pa": 16.75,
+    "nav_per_unit": null,
+    "maturity_date": "2027-12-31"
+  },
+  {
+    "Product_ID": "MF-ARM-MMF",
+    "asset_class": "MUTUAL_FUNDS",
+    "product_name": "ARM Money Market Fund",
+    "interest_rate_pa": 17.2,
+    "nav_per_unit": 100.0,
+    "maturity_date": null
+  },
+  {
+    "Product_ID": "MF-STANBIC-MMF",
+    "asset_class": "MUTUAL_FUNDS",
+    "product_name": "Stanbic IBTC Money Market Fund",
+    "interest_rate_pa": 14.13,
+    "nav_per_unit": 100.0,
+    "maturity_date": null
+  },
+  {
+    "Product_ID": "MF-COREONE-BALANCED",
+    "asset_class": "MUTUAL_FUNDS",
+    "product_name": "CoreOne Balanced Fund",
+    "interest_rate_pa": null,
+    "nav_per_unit": 152.34,
+    "maturity_date": null
+  },
+  {
+    "Product_ID": "MF-CHAPEL-EQTY",
+    "asset_class": "MUTUAL_FUNDS",
+    "product_name": "Chapel Hill Equity Growth Fund",
+    "interest_rate_pa": null,
+    "nav_per_unit": 88.21,
+    "maturity_date": null
+  },
+  {
+    "Product_ID": "MF-UNITED-FIXED",
+    "asset_class": "MUTUAL_FUNDS",
+    "product_name": "United Capital Fixed Income Fund",
+    "interest_rate_pa": 15.38,
+    "nav_per_unit": 121.05,
+    "maturity_date": null
+  },
+  {
+    "Product_ID": "SV-FLEXI-01",
+    "asset_class": "SAVINGS",
+    "product_name": "Flexi Save Wallet",
+    "interest_rate_pa": 12.5,
+    "nav_per_unit": null,
+    "maturity_date": null
+  },
+  {
+    "Product_ID": "SV-TARGET-01",
+    "asset_class": "SAVINGS",
+    "product_name": "Target Save Plan",
+    "interest_rate_pa": 13.75,
+    "nav_per_unit": null,
+    "maturity_date": null
+  },
+  {
+    "Product_ID": "SV-FIXED-30D",
+    "asset_class": "SAVINGS",
+    "product_name": "30 Day Fixed Save",
+    "interest_rate_pa": 14.0,
+    "nav_per_unit": null,
+    "maturity_date": null
+  },
+  {
+    "Product_ID": "SV-FIXED-90D",
+    "asset_class": "SAVINGS",
+    "product_name": "90 Day Fixed Save",
+    "interest_rate_pa": 15.5,
+    "nav_per_unit": null,
+    "maturity_date": null
+  },
+  {
+    "Product_ID": "CP-DANGOTE-180",
+    "asset_class": "COMMERCIAL_PAPER",
+    "product_name": "Dangote Sugar Commercial Paper 180D",
+    "interest_rate_pa": 18.9,
+    "nav_per_unit": null,
+    "maturity_date": "2026-03-14"
+  },
+  {
+    "Product_ID": "CP-MTN-270",
+    "asset_class": "COMMERCIAL_PAPER",
+    "product_name": "MTN Nigeria Commercial Paper 270D",
+    "interest_rate_pa": 18.1,
+    "nav_per_unit": null,
+    "maturity_date": "2026-06-20"
+  },
+  {
+    "Product_ID": "CP-FLOURMILL-180",
+    "asset_class": "COMMERCIAL_PAPER",
+    "product_name": "Flour Mills Commercial Paper 180D",
+    "interest_rate_pa": 18.55,
+    "nav_per_unit": null,
+    "maturity_date": "2026-04-02"
+  },
+  {
+    "Product_ID": "EQ-MTN-01",
+    "asset_class": "EQUITY",
+    "product_name": "MTN Nigeria Communications Plc",
+    "interest_rate_pa": null,
+    "nav_per_unit": 218.5,
+    "maturity_date": null
+  },
+  {
+    "Product_ID": "EQ-DANGCEM-01",
+    "asset_class": "EQUITY",
+    "product_name": "Dangote Cement Plc",
+    "interest_rate_pa": null,
+    "nav_per_unit": 412.0,
+    "maturity_date": null
+  },
+  {
+    "Product_ID": "EQ-GTCO-01",
+    "asset_class": "EQUITY",
+    "product_name": "Guaranty Trust Holding Co Plc",
+    "interest_rate_pa": null,
+    "nav_per_unit": 58.75,
+    "maturity_date": null
+  },
+  {
+    "Product_ID": "EQ-ZENITHBANK-01",
+    "asset_class": "EQUITY",
+    "product_name": "Zenith Bank Plc",
+    "interest_rate_pa": null,
+    "nav_per_unit": 46.3,
+    "maturity_date": null
+  },
+  {
+    "Product_ID": "EQ-ACCESSCORP-01",
+    "asset_class": "EQUITY",
+    "product_name": "Access Holdings Plc",
+    "interest_rate_pa": null,
+    "nav_per_unit": 22.15,
+    "maturity_date": null
+  },
+  {
+    "Product_ID": "EQ-BUAFOODS-01",
+    "asset_class": "EQUITY",
+    "product_name": "BUA Foods Plc",
+    "interest_rate_pa": null,
+    "nav_per_unit": 145.6,
+    "maturity_date": null
+  },
+  {
+    "Product_ID": "EQ-AIRTELAFRICA-01",
+    "asset_class": "EQUITY",
+    "product_name": "Airtel Africa Plc",
+    "interest_rate_pa": null,
+    "nav_per_unit": 2150.0,
+    "maturity_date": null
+  }
+]

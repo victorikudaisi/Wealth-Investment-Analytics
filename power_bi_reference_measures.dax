@@ -1,0 +1,83 @@
+// reference date table based on cleaned transaction dates
+DateTable =
+ADDCOLUMNS (
+    CALENDAR (
+        MIN ( 'wallet_transactions_clean'[transaction_date] ),
+        MAX ( 'wallet_transactions_clean'[transaction_date] )
+    ),
+    "Year", YEAR ( [Date] ),
+    "MonthNumber", MONTH ( [Date] ),
+    "MonthShort", FORMAT ( [Date], "mmm" ),
+    "YearMonth", FORMAT ( [Date], "yyyy-MM" ),
+    "YearMonthSort", YEAR ( [Date] ) * 100 + MONTH ( [Date] )
+)
+
+// account snapshot values are not historically time-filtered
+Total Registered Accounts =
+DISTINCTCOUNT ( 'accounts_master_clean'[account_id] )
+
+Total Wallet Balance =
+SUM ( 'accounts_master_clean'[wallet_balance] )
+
+// gross trade principal is not current aum
+Total Investment Principal =
+SUM ( 'Portfolio_Holdings'[total_principal] )
+
+Total Investment Accounts =
+DISTINCTCOUNT ( 'Portfolio_Holdings'[account_fk] )
+
+Total Transaction Value =
+SUM ( 'wallet_transactions_clean'[amount] )
+
+Total Transactions =
+COUNTROWS ( 'wallet_transactions_clean' )
+
+Successful Transactions =
+CALCULATE (
+    [Total Transactions],
+    'wallet_transactions_clean'[status_clean] = "SUCCESSFUL"
+)
+
+Transaction Success Rate =
+DIVIDE ( [Successful Transactions], [Total Transactions], 0 )
+
+Total Deposits =
+CALCULATE (
+    SUM ( 'wallet_transactions_clean'[amount] ),
+    'wallet_transactions_clean'[status_clean] = "SUCCESSFUL",
+    'wallet_transactions_clean'[txn_type_clean] = "DEPOSIT"
+)
+
+Total Withdrawals =
+CALCULATE (
+    SUM ( 'wallet_transactions_clean'[amount] ),
+    'wallet_transactions_clean'[status_clean] = "SUCCESSFUL",
+    'wallet_transactions_clean'[txn_type_clean] = "WITHDRAWAL"
+)
+
+Net External Funding =
+[Total Deposits] - [Total Withdrawals]
+
+Total Investment Purchases =
+CALCULATE (
+    SUM ( 'wallet_transactions_clean'[amount] ),
+    'wallet_transactions_clean'[status_clean] = "SUCCESSFUL",
+    'wallet_transactions_clean'[txn_type_clean] = "INVESTMENT_PURCHASE"
+)
+
+Total Investment Redemptions =
+CALCULATE (
+    SUM ( 'wallet_transactions_clean'[amount] ),
+    'wallet_transactions_clean'[status_clean] = "SUCCESSFUL",
+    'wallet_transactions_clean'[txn_type_clean] = "INVESTMENT_REDEMPTION"
+)
+
+Net Investment Wallet Flow =
+[Total Investment Purchases] - [Total Investment Redemptions]
+
+Investment Participation Rate =
+DIVIDE ( [Total Investment Accounts], [Total Registered Accounts], 0 )
+
+// the investor count below counts period traders when the date relationship filters trades
+Investors Trading in Period =
+DISTINCTCOUNT ( 'Portfolio_Holdings'[account_fk] )

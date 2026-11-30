@@ -1,0 +1,2602 @@
+[
+  {
+    "rule_id": 1,
+    "account_id": 100020,
+    "saved_card_ref": 23,
+    "target_product": "SV-TARGET-01",
+    "frequency": "MONTHLY",
+    "recurring_amount": 1098.07,
+    "next_run_epoch": 1825660800,
+    "is_enabled": "FALSE"
+  },
+  {
+    "rule_id": 2,
+    "account_id": 100256,
+    "saved_card_ref": 266,
+    "target_product": "MF-ARM-MMF",
+    "frequency": "WEEKLY",
+    "recurring_amount": 27233.82,
+    "next_run_epoch": 1781946000,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 3,
+    "account_id": 100204,
+    "saved_card_ref": 209,
+    "target_product": "SV-TARGET-01",
+    "frequency": "MONTHLY",
+    "recurring_amount": 50061.95,
+    "next_run_epoch": 1785168000,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 4,
+    "account_id": 100305,
+    "saved_card_ref": 317,
+    "target_product": "MF-UNITED-FIXED",
+    "frequency": "MONTHLY",
+    "recurring_amount": 5400.42,
+    "next_run_epoch": 1822384800,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 5,
+    "account_id": 100103,
+    "saved_card_ref": 114,
+    "target_product": "MF-COREONE-BALANCED",
+    "frequency": "MONTHLY",
+    "recurring_amount": 4685.67,
+    "next_run_epoch": 1792105200,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 6,
+    "account_id": 100223,
+    "saved_card_ref": 233,
+    "target_product": "MF-COREONE-BALANCED",
+    "frequency": "MONTHLY",
+    "recurring_amount": 23775.13,
+    "next_run_epoch": 1781442000,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 7,
+    "account_id": 100484,
+    "saved_card_ref": 481,
+    "target_product": "MF-ARM-MMF",
+    "frequency": "MONTHLY",
+    "recurring_amount": 1008.29,
+    "next_run_epoch": 1810846800,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 8,
+    "account_id": 100495,
+    "saved_card_ref": 494,
+    "target_product": "TB-364D-2025",
+    "frequency": "MONTHLY",
+    "recurring_amount": 105330.44,
+    "next_run_epoch": 1781082000,
+    "is_enabled": "FALSE"
+  },
+  {
+    "rule_id": 9,
+    "account_id": 100479,
+    "saved_card_ref": 476,
+    "target_product": "MF-CHAPEL-EQTY",
+    "frequency": "MONTHLY",
+    "recurring_amount": 93347.75,
+    "next_run_epoch": 1791424800,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 10,
+    "account_id": 100373,
+    "saved_card_ref": 372,
+    "target_product": "MF-COREONE-BALANCED",
+    "frequency": "MONTHLY",
+    "recurring_amount": 10326.73,
+    "next_run_epoch": 1793448000,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 11,
+    "account_id": 100042,
+    "saved_card_ref": 47,
+    "target_product": "MF-STANBIC-MMF",
+    "frequency": "MONTHLY",
+    "recurring_amount": 26144.55,
+    "next_run_epoch": 1788134400,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 12,
+    "account_id": 100041,
+    "saved_card_ref": 45,
+    "target_product": "TB-91D-2025B",
+    "frequency": "MONTHLY",
+    "recurring_amount": 91681.66,
+    "next_run_epoch": 1794297600,
+    "is_enabled": "FALSE"
+  },
+  {
+    "rule_id": 13,
+    "account_id": 100469,
+    "saved_card_ref": 462,
+    "target_product": "MF-UNITED-FIXED",
+    "frequency": "MONTHLY",
+    "recurring_amount": 27357.9,
+    "next_run_epoch": 1826982000,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 14,
+    "account_id": 100256,
+    "saved_card_ref": 266,
+    "target_product": "TB-182D-2026",
+    "frequency": "MONTHLY",
+    "recurring_amount": 22839.97,
+    "next_run_epoch": 1827370800,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 15,
+    "account_id": 100102,
+    "saved_card_ref": 113,
+    "target_product": "TB-364D-2025",
+    "frequency": "MONTHLY",
+    "recurring_amount": 1048.1,
+    "next_run_epoch": 1787180400,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 16,
+    "account_id": 100259,
+    "saved_card_ref": 269,
+    "target_product": "TB-364D-2025",
+    "frequency": "MONTHLY",
+    "recurring_amount": 1851.79,
+    "next_run_epoch": 1818954000,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 17,
+    "account_id": 100477,
+    "saved_card_ref": 474,
+    "target_product": "TB-91D-2025B",
+    "frequency": "MONTHLY",
+    "recurring_amount": 52337.29,
+    "next_run_epoch": 1819940400,
+    "is_enabled": "FALSE"
+  },
+  {
+    "rule_id": 18,
+    "account_id": 100208,
+    "saved_card_ref": 214,
+    "target_product": "TB-182D-2026",
+    "frequency": "WEEKLY",
+    "recurring_amount": 96619.1,
+    "next_run_epoch": 1773158400,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 19,
+    "account_id": 100317,
+    "saved_card_ref": 323,
+    "target_product": "SV-FIXED-30D",
+    "frequency": "MONTHLY",
+    "recurring_amount": 26683.34,
+    "next_run_epoch": 1810382400,
+    "is_enabled": "FALSE"
+  },
+  {
+    "rule_id": 20,
+    "account_id": 100180,
+    "saved_card_ref": 189,
+    "target_product": "TB-91D-2025B",
+    "frequency": "MONTHLY",
+    "recurring_amount": 5269.75,
+    "next_run_epoch": 1830193200,
+    "is_enabled": "FALSE"
+  },
+  {
+    "rule_id": 21,
+    "account_id": 100291,
+    "saved_card_ref": 303,
+    "target_product": "MF-UNITED-FIXED",
+    "frequency": "MONTHLY",
+    "recurring_amount": 5327.06,
+    "next_run_epoch": 1769328000,
+    "is_enabled": "FALSE"
+  },
+  {
+    "rule_id": 22,
+    "account_id": 100479,
+    "saved_card_ref": 476,
+    "target_product": "MF-UNITED-FIXED",
+    "frequency": "WEEKLY",
+    "recurring_amount": 22835.42,
+    "next_run_epoch": 1813557600,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 23,
+    "account_id": 100305,
+    "saved_card_ref": 317,
+    "target_product": "TB-364D-2025",
+    "frequency": "DAILY",
+    "recurring_amount": 108727.78,
+    "next_run_epoch": 1808366400,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 24,
+    "account_id": 100411,
+    "saved_card_ref": 411,
+    "target_product": "TB-91D-2026",
+    "frequency": "MONTHLY",
+    "recurring_amount": 4586.04,
+    "next_run_epoch": 1801580400,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 25,
+    "account_id": 100410,
+    "saved_card_ref": 410,
+    "target_product": "TB-91D-2026",
+    "frequency": "MONTHLY",
+    "recurring_amount": 49213.55,
+    "next_run_epoch": 1829923200,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 26,
+    "account_id": 100448,
+    "saved_card_ref": 442,
+    "target_product": "TB-91D-2025B",
+    "frequency": "MONTHLY",
+    "recurring_amount": 101448.93,
+    "next_run_epoch": 1783234800,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 27,
+    "account_id": 100280,
+    "saved_card_ref": 288,
+    "target_product": "SV-FIXED-30D",
+    "frequency": "DAILY",
+    "recurring_amount": 95956.46,
+    "next_run_epoch": 1801317600,
+    "is_enabled": "true"
+  },
+  {
+    "rule_id": 28,
+    "account_id": 100088,
+    "saved_card_ref": 100,
+    "target_product": "TB-364D-2025",
+    "frequency": "MONTHLY",
+    "recurring_amount": 9552.05,
+    "next_run_epoch": 1819688400,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 29,
+    "account_id": 100033,
+    "saved_card_ref": 38,
+    "target_product": "SV-FIXED-90D",
+    "frequency": "MONTHLY",
+    "recurring_amount": 107045.76,
+    "next_run_epoch": 1817938800,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 30,
+    "account_id": 100085,
+    "saved_card_ref": 95,
+    "target_product": "SV-FIXED-30D",
+    "frequency": "MONTHLY",
+    "recurring_amount": 2107.2,
+    "next_run_epoch": 1812686400,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 31,
+    "account_id": 100338,
+    "saved_card_ref": 343,
+    "target_product": "MF-STANBIC-MMF",
+    "frequency": "WEEKLY",
+    "recurring_amount": 4769.73,
+    "next_run_epoch": 1799694000,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 32,
+    "account_id": 100120,
+    "saved_card_ref": 129,
+    "target_product": "MF-CHAPEL-EQTY",
+    "frequency": "MONTHLY",
+    "recurring_amount": 2043.91,
+    "next_run_epoch": 1789376400,
+    "is_enabled": "FALSE"
+  },
+  {
+    "rule_id": 33,
+    "account_id": 100351,
+    "saved_card_ref": 353,
+    "target_product": "MF-CHAPEL-EQTY",
+    "frequency": "WEEKLY",
+    "recurring_amount": 9013.24,
+    "next_run_epoch": 1802012400,
+    "is_enabled": "FALSE"
+  },
+  {
+    "rule_id": 34,
+    "account_id": 100459,
+    "saved_card_ref": 451,
+    "target_product": "MF-CHAPEL-EQTY",
+    "frequency": "MONTHLY",
+    "recurring_amount": 98204.93,
+    "next_run_epoch": 1819342800,
+    "is_enabled": "FALSE"
+  },
+  {
+    "rule_id": 35,
+    "account_id": 100414,
+    "saved_card_ref": 418,
+    "target_product": "SV-TARGET-01",
+    "frequency": "MONTHLY",
+    "recurring_amount": 934.85,
+    "next_run_epoch": 1794938400,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 36,
+    "account_id": 100402,
+    "saved_card_ref": 403,
+    "target_product": "TB-364D-2025",
+    "frequency": "MONTHLY",
+    "recurring_amount": 9517.85,
+    "next_run_epoch": 1812085200,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 37,
+    "account_id": 100042,
+    "saved_card_ref": 49,
+    "target_product": "TB-364D-2025",
+    "frequency": "DAILY",
+    "recurring_amount": 5326.8,
+    "next_run_epoch": 1813060800,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 38,
+    "account_id": 100321,
+    "saved_card_ref": 326,
+    "target_product": "TB-91D-2025B",
+    "frequency": "WEEKLY",
+    "recurring_amount": 4828.02,
+    "next_run_epoch": 1824753600,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 39,
+    "account_id": 100469,
+    "saved_card_ref": 462,
+    "target_product": "TB-182D-2026",
+    "frequency": "WEEKLY",
+    "recurring_amount": 9314.75,
+    "next_run_epoch": 1810515600,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 40,
+    "account_id": 100221,
+    "saved_card_ref": 230,
+    "target_product": "TB-91D-2026",
+    "frequency": "MONTHLY",
+    "recurring_amount": 97410.99,
+    "next_run_epoch": 1828933200,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 41,
+    "account_id": 100059,
+    "saved_card_ref": 68,
+    "target_product": "MF-ARM-MMF",
+    "frequency": "MONTHLY",
+    "recurring_amount": 1976.1,
+    "next_run_epoch": 1808982000,
+    "is_enabled": "FALSE"
+  },
+  {
+    "rule_id": 42,
+    "account_id": 100085,
+    "saved_card_ref": 95,
+    "target_product": "TB-91D-2025B",
+    "frequency": "WEEKLY",
+    "recurring_amount": 25615.75,
+    "next_run_epoch": 1798992000,
+    "is_enabled": "FALSE"
+  },
+  {
+    "rule_id": 43,
+    "account_id": 100257,
+    "saved_card_ref": 267,
+    "target_product": "MF-CHAPEL-EQTY",
+    "frequency": "DAILY",
+    "recurring_amount": 5466.05,
+    "next_run_epoch": 1804867200,
+    "is_enabled": "true"
+  },
+  {
+    "rule_id": 44,
+    "account_id": 100218,
+    "saved_card_ref": 227,
+    "target_product": "TB-364D-2025",
+    "frequency": "MONTHLY",
+    "recurring_amount": 9234.76,
+    "next_run_epoch": 1828418400,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 45,
+    "account_id": 100120,
+    "saved_card_ref": 129,
+    "target_product": "TB-91D-2026",
+    "frequency": "DAILY",
+    "recurring_amount": 4847.88,
+    "next_run_epoch": 1773986400,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 46,
+    "account_id": 100209,
+    "saved_card_ref": 216,
+    "target_product": "TB-91D-2026",
+    "frequency": "MONTHLY",
+    "recurring_amount": 52834.99,
+    "next_run_epoch": 1770642000,
+    "is_enabled": "FALSE"
+  },
+  {
+    "rule_id": 47,
+    "account_id": 100062,
+    "saved_card_ref": 73,
+    "target_product": "SV-TARGET-01",
+    "frequency": "MONTHLY",
+    "recurring_amount": 1954.5,
+    "next_run_epoch": 1807038000,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 48,
+    "account_id": 100292,
+    "saved_card_ref": 305,
+    "target_product": "MF-COREONE-BALANCED",
+    "frequency": "WEEKLY",
+    "recurring_amount": 9565.67,
+    "next_run_epoch": 1783512000,
+    "is_enabled": "FALSE"
+  },
+  {
+    "rule_id": 49,
+    "account_id": 100191,
+    "saved_card_ref": 198,
+    "target_product": "SV-TARGET-01",
+    "frequency": "MONTHLY",
+    "recurring_amount": 26140.81,
+    "next_run_epoch": 1767672000,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 50,
+    "account_id": 100289,
+    "saved_card_ref": 302,
+    "target_product": "TB-91D-2026",
+    "frequency": "MONTHLY",
+    "recurring_amount": 25240.61,
+    "next_run_epoch": 1770325200,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 51,
+    "account_id": 100105,
+    "saved_card_ref": 115,
+    "target_product": "MF-STANBIC-MMF",
+    "frequency": "MONTHLY",
+    "recurring_amount": 10364.9,
+    "next_run_epoch": 1769630400,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 52,
+    "account_id": 100050,
+    "saved_card_ref": 58,
+    "target_product": "MF-ARM-MMF",
+    "frequency": "WEEKLY",
+    "recurring_amount": 10073.68,
+    "next_run_epoch": 1775869200,
+    "is_enabled": "FALSE"
+  },
+  {
+    "rule_id": 53,
+    "account_id": 100277,
+    "saved_card_ref": 287,
+    "target_product": "MF-ARM-MMF",
+    "frequency": "DAILY",
+    "recurring_amount": 1956.45,
+    "next_run_epoch": 1815879600,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 54,
+    "account_id": 100062,
+    "saved_card_ref": 74,
+    "target_product": "TB-182D-2026",
+    "frequency": "WEEKLY",
+    "recurring_amount": 99855.81,
+    "next_run_epoch": 1796428800,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 55,
+    "account_id": 100033,
+    "saved_card_ref": 38,
+    "target_product": "MF-CHAPEL-EQTY",
+    "frequency": "MONTHLY",
+    "recurring_amount": 45371.6,
+    "next_run_epoch": 1783699200,
+    "is_enabled": "false"
+  },
+  {
+    "rule_id": 56,
+    "account_id": 100485,
+    "saved_card_ref": 483,
+    "target_product": "TB-91D-2026",
+    "frequency": "WEEKLY",
+    "recurring_amount": 46872.65,
+    "next_run_epoch": 1768442400,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 57,
+    "account_id": 100479,
+    "saved_card_ref": 476,
+    "target_product": "TB-91D-2026",
+    "frequency": "WEEKLY",
+    "recurring_amount": 94665.61,
+    "next_run_epoch": 1818900000,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 58,
+    "account_id": 100471,
+    "saved_card_ref": 464,
+    "target_product": "SV-FLEXI-01",
+    "frequency": "MONTHLY",
+    "recurring_amount": 1003.43,
+    "next_run_epoch": 1770408000,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 59,
+    "account_id": 100432,
+    "saved_card_ref": 428,
+    "target_product": "TB-91D-2026",
+    "frequency": "MONTHLY",
+    "recurring_amount": 107529.01,
+    "next_run_epoch": 1796184000,
+    "is_enabled": "true"
+  },
+  {
+    "rule_id": 60,
+    "account_id": 100379,
+    "saved_card_ref": 377,
+    "target_product": "SV-FLEXI-01",
+    "frequency": "DAILY",
+    "recurring_amount": 9543.77,
+    "next_run_epoch": 1775451600,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 61,
+    "account_id": 100280,
+    "saved_card_ref": 288,
+    "target_product": "MF-CHAPEL-EQTY",
+    "frequency": "MONTHLY",
+    "recurring_amount": 2136.38,
+    "next_run_epoch": 1793185200,
+    "is_enabled": "false"
+  },
+  {
+    "rule_id": 62,
+    "account_id": 100103,
+    "saved_card_ref": 114,
+    "target_product": "SV-TARGET-01",
+    "frequency": "MONTHLY",
+    "recurring_amount": 4523.53,
+    "next_run_epoch": 1790197200,
+    "is_enabled": "FALSE"
+  },
+  {
+    "rule_id": 63,
+    "account_id": 100206,
+    "saved_card_ref": 212,
+    "target_product": "TB-91D-2026",
+    "frequency": "MONTHLY",
+    "recurring_amount": 1989.44,
+    "next_run_epoch": 1795251600,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 64,
+    "account_id": 100344,
+    "saved_card_ref": 348,
+    "target_product": "SV-FIXED-30D",
+    "frequency": "MONTHLY",
+    "recurring_amount": 992.18,
+    "next_run_epoch": 1826215200,
+    "is_enabled": "FALSE"
+  },
+  {
+    "rule_id": 65,
+    "account_id": 100033,
+    "saved_card_ref": 38,
+    "target_product": "SV-FIXED-30D",
+    "frequency": "WEEKLY",
+    "recurring_amount": 1971.13,
+    "next_run_epoch": 1794110400,
+    "is_enabled": "FALSE"
+  },
+  {
+    "rule_id": 66,
+    "account_id": 100500,
+    "saved_card_ref": 499,
+    "target_product": "MF-ARM-MMF",
+    "frequency": "MONTHLY",
+    "recurring_amount": 26600.98,
+    "next_run_epoch": 1774738800,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 67,
+    "account_id": 100017,
+    "saved_card_ref": 20,
+    "target_product": "MF-STANBIC-MMF",
+    "frequency": "WEEKLY",
+    "recurring_amount": 952.67,
+    "next_run_epoch": 1770703200,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 68,
+    "account_id": 100399,
+    "saved_card_ref": 400,
+    "target_product": "MF-UNITED-FIXED",
+    "frequency": "MONTHLY",
+    "recurring_amount": 97062.39,
+    "next_run_epoch": 1793682000,
+    "is_enabled": "true"
+  },
+  {
+    "rule_id": 69,
+    "account_id": 100320,
+    "saved_card_ref": 325,
+    "target_product": "MF-STANBIC-MMF",
+    "frequency": "MONTHLY",
+    "recurring_amount": 957.23,
+    "next_run_epoch": 1816459200,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 70,
+    "account_id": 100486,
+    "saved_card_ref": 484,
+    "target_product": "TB-91D-2026",
+    "frequency": "MONTHLY",
+    "recurring_amount": 107196.31,
+    "next_run_epoch": 1796313600,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 71,
+    "account_id": 100258,
+    "saved_card_ref": 268,
+    "target_product": "MF-CHAPEL-EQTY",
+    "frequency": "WEEKLY",
+    "recurring_amount": 4910.99,
+    "next_run_epoch": 1814072400,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 72,
+    "account_id": 100090,
+    "saved_card_ref": 101,
+    "target_product": "MF-CHAPEL-EQTY",
+    "frequency": "DAILY",
+    "recurring_amount": 54325.59,
+    "next_run_epoch": 1804600800,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 73,
+    "account_id": 100293,
+    "saved_card_ref": 306,
+    "target_product": "SV-FLEXI-01",
+    "frequency": "MONTHLY",
+    "recurring_amount": 912.28,
+    "next_run_epoch": 1802905200,
+    "is_enabled": "true"
+  },
+  {
+    "rule_id": 74,
+    "account_id": 100232,
+    "saved_card_ref": 244,
+    "target_product": "TB-182D-2026",
+    "frequency": "MONTHLY",
+    "recurring_amount": 949.6,
+    "next_run_epoch": 1768770000,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 75,
+    "account_id": 100120,
+    "saved_card_ref": 129,
+    "target_product": "MF-STANBIC-MMF",
+    "frequency": "MONTHLY",
+    "recurring_amount": 9321.52,
+    "next_run_epoch": 1778706000,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 76,
+    "account_id": 100143,
+    "saved_card_ref": 152,
+    "target_product": "SV-FIXED-30D",
+    "frequency": "DAILY",
+    "recurring_amount": 51815.48,
+    "next_run_epoch": 1773356400,
+    "is_enabled": "true"
+  },
+  {
+    "rule_id": 77,
+    "account_id": 100410,
+    "saved_card_ref": 410,
+    "target_product": "SV-TARGET-01",
+    "frequency": "MONTHLY",
+    "recurring_amount": 9820.97,
+    "next_run_epoch": 1822978800,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 78,
+    "account_id": 100040,
+    "saved_card_ref": 44,
+    "target_product": "TB-182D-2026",
+    "frequency": "DAILY",
+    "recurring_amount": 27239.18,
+    "next_run_epoch": 1827349200,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 79,
+    "account_id": 100105,
+    "saved_card_ref": 115,
+    "target_product": "TB-182D-2026",
+    "frequency": "WEEKLY",
+    "recurring_amount": 4886.96,
+    "next_run_epoch": 1816138800,
+    "is_enabled": "FALSE"
+  },
+  {
+    "rule_id": 80,
+    "account_id": 100142,
+    "saved_card_ref": 151,
+    "target_product": "MF-ARM-MMF",
+    "frequency": "MONTHLY",
+    "recurring_amount": 5448.85,
+    "next_run_epoch": 1799056800,
+    "is_enabled": "FALSE"
+  },
+  {
+    "rule_id": 81,
+    "account_id": 100314,
+    "saved_card_ref": 321,
+    "target_product": "TB-91D-2025B",
+    "frequency": "MONTHLY",
+    "recurring_amount": 25191.03,
+    "next_run_epoch": 1797458400,
+    "is_enabled": "true"
+  },
+  {
+    "rule_id": 82,
+    "account_id": 100330,
+    "saved_card_ref": 334,
+    "target_product": "MF-ARM-MMF",
+    "frequency": "DAILY",
+    "recurring_amount": 101269.64,
+    "next_run_epoch": 1829181600,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 83,
+    "account_id": 100094,
+    "saved_card_ref": 107,
+    "target_product": "SV-FIXED-90D",
+    "frequency": "MONTHLY",
+    "recurring_amount": 90126.52,
+    "next_run_epoch": 1813226400,
+    "is_enabled": "true"
+  },
+  {
+    "rule_id": 84,
+    "account_id": 100112,
+    "saved_card_ref": 122,
+    "target_product": "MF-STANBIC-MMF",
+    "frequency": "DAILY",
+    "recurring_amount": 906.55,
+    "next_run_epoch": 1809349200,
+    "is_enabled": "FALSE"
+  },
+  {
+    "rule_id": 85,
+    "account_id": 100307,
+    "saved_card_ref": 318,
+    "target_product": "SV-TARGET-01",
+    "frequency": "DAILY",
+    "recurring_amount": 4802.61,
+    "next_run_epoch": 1799323200,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 86,
+    "account_id": 100264,
+    "saved_card_ref": 274,
+    "target_product": "MF-COREONE-BALANCED",
+    "frequency": "DAILY",
+    "recurring_amount": 5374.14,
+    "next_run_epoch": 1823929200,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 87,
+    "account_id": 100382,
+    "saved_card_ref": 380,
+    "target_product": "SV-FIXED-90D",
+    "frequency": "MONTHLY",
+    "recurring_amount": 10765.58,
+    "next_run_epoch": 1795629600,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 88,
+    "account_id": 100485,
+    "saved_card_ref": 483,
+    "target_product": "SV-FIXED-30D",
+    "frequency": "MONTHLY",
+    "recurring_amount": 1943.53,
+    "next_run_epoch": 1829800800,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 89,
+    "account_id": 100214,
+    "saved_card_ref": 224,
+    "target_product": "SV-FIXED-90D",
+    "frequency": "MONTHLY",
+    "recurring_amount": 9749.03,
+    "next_run_epoch": 1814587200,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 90,
+    "account_id": 100360,
+    "saved_card_ref": 362,
+    "target_product": "SV-FIXED-30D",
+    "frequency": "DAILY",
+    "recurring_amount": 5190.04,
+    "next_run_epoch": 1769518800,
+    "is_enabled": "true"
+  },
+  {
+    "rule_id": 91,
+    "account_id": 100096,
+    "saved_card_ref": 109,
+    "target_product": "TB-91D-2025B",
+    "frequency": "MONTHLY",
+    "recurring_amount": 47731.7,
+    "next_run_epoch": 1806372000,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 92,
+    "account_id": 100289,
+    "saved_card_ref": 302,
+    "target_product": "SV-TARGET-01",
+    "frequency": "WEEKLY",
+    "recurring_amount": 4918.67,
+    "next_run_epoch": 1774000800,
+    "is_enabled": "true"
+  },
+  {
+    "rule_id": 93,
+    "account_id": 100062,
+    "saved_card_ref": 72,
+    "target_product": "MF-STANBIC-MMF",
+    "frequency": "WEEKLY",
+    "recurring_amount": 1046.87,
+    "next_run_epoch": 1771804800,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 94,
+    "account_id": 100392,
+    "saved_card_ref": 393,
+    "target_product": "MF-UNITED-FIXED",
+    "frequency": "WEEKLY",
+    "recurring_amount": 2196.2,
+    "next_run_epoch": 1815631200,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 95,
+    "account_id": 100202,
+    "saved_card_ref": 208,
+    "target_product": "MF-UNITED-FIXED",
+    "frequency": "MONTHLY",
+    "recurring_amount": 27121.13,
+    "next_run_epoch": 1826820000,
+    "is_enabled": "true"
+  },
+  {
+    "rule_id": 96,
+    "account_id": 100364,
+    "saved_card_ref": 366,
+    "target_product": "SV-FLEXI-01",
+    "frequency": "WEEKLY",
+    "recurring_amount": 989.82,
+    "next_run_epoch": 1826816400,
+    "is_enabled": "FALSE"
+  },
+  {
+    "rule_id": 97,
+    "account_id": 100495,
+    "saved_card_ref": 494,
+    "target_product": "SV-FIXED-30D",
+    "frequency": "MONTHLY",
+    "recurring_amount": 4862.4,
+    "next_run_epoch": 1778220000,
+    "is_enabled": "FALSE"
+  },
+  {
+    "rule_id": 98,
+    "account_id": 100044,
+    "saved_card_ref": 51,
+    "target_product": "MF-STANBIC-MMF",
+    "frequency": "WEEKLY",
+    "recurring_amount": 4793.14,
+    "next_run_epoch": 1816992000,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 99,
+    "account_id": 100138,
+    "saved_card_ref": 143,
+    "target_product": "SV-FIXED-30D",
+    "frequency": "WEEKLY",
+    "recurring_amount": 5234.57,
+    "next_run_epoch": 1784566800,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 100,
+    "account_id": 100500,
+    "saved_card_ref": 499,
+    "target_product": "TB-364D-2025",
+    "frequency": "WEEKLY",
+    "recurring_amount": 100203.38,
+    "next_run_epoch": 1800421200,
+    "is_enabled": "false"
+  },
+  {
+    "rule_id": 101,
+    "account_id": 100020,
+    "saved_card_ref": 23,
+    "target_product": "SV-FLEXI-01",
+    "frequency": "DAILY",
+    "recurring_amount": 1053.87,
+    "next_run_epoch": 1775966400,
+    "is_enabled": "FALSE"
+  },
+  {
+    "rule_id": 102,
+    "account_id": 100015,
+    "saved_card_ref": 18,
+    "target_product": "MF-COREONE-BALANCED",
+    "frequency": "DAILY",
+    "recurring_amount": 991.34,
+    "next_run_epoch": 1830078000,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 103,
+    "account_id": 100358,
+    "saved_card_ref": 360,
+    "target_product": "MF-COREONE-BALANCED",
+    "frequency": "MONTHLY",
+    "recurring_amount": 107093.67,
+    "next_run_epoch": 1797444000,
+    "is_enabled": "FALSE"
+  },
+  {
+    "rule_id": 104,
+    "account_id": 100263,
+    "saved_card_ref": 273,
+    "target_product": "TB-182D-2026",
+    "frequency": "WEEKLY",
+    "recurring_amount": 1839.59,
+    "next_run_epoch": 1810810800,
+    "is_enabled": "true"
+  },
+  {
+    "rule_id": 105,
+    "account_id": 100025,
+    "saved_card_ref": 28,
+    "target_product": "TB-91D-2025B",
+    "frequency": "MONTHLY",
+    "recurring_amount": 109818.12,
+    "next_run_epoch": 1821348000,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 106,
+    "account_id": 100474,
+    "saved_card_ref": 469,
+    "target_product": "SV-FIXED-90D",
+    "frequency": "MONTHLY",
+    "recurring_amount": 1055.4,
+    "next_run_epoch": 1770058800,
+    "is_enabled": "FALSE"
+  },
+  {
+    "rule_id": 107,
+    "account_id": 100209,
+    "saved_card_ref": 216,
+    "target_product": "MF-COREONE-BALANCED",
+    "frequency": "MONTHLY",
+    "recurring_amount": 26025.24,
+    "next_run_epoch": 1808017200,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 108,
+    "account_id": 100441,
+    "saved_card_ref": 436,
+    "target_product": "MF-STANBIC-MMF",
+    "frequency": "WEEKLY",
+    "recurring_amount": 94057.51,
+    "next_run_epoch": 1809021600,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 109,
+    "account_id": 100193,
+    "saved_card_ref": 201,
+    "target_product": "MF-UNITED-FIXED",
+    "frequency": "MONTHLY",
+    "recurring_amount": 25290.04,
+    "next_run_epoch": 1774645200,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 110,
+    "account_id": 100312,
+    "saved_card_ref": 320,
+    "target_product": "SV-FLEXI-01",
+    "frequency": "WEEKLY",
+    "recurring_amount": 97512.87,
+    "next_run_epoch": 1817089200,
+    "is_enabled": "true"
+  },
+  {
+    "rule_id": 111,
+    "account_id": 100210,
+    "saved_card_ref": 217,
+    "target_product": "SV-FIXED-90D",
+    "frequency": "WEEKLY",
+    "recurring_amount": 92233.93,
+    "next_run_epoch": 1822327200,
+    "is_enabled": "FALSE"
+  },
+  {
+    "rule_id": 112,
+    "account_id": 100258,
+    "saved_card_ref": 268,
+    "target_product": "SV-FIXED-90D",
+    "frequency": "MONTHLY",
+    "recurring_amount": 9023.92,
+    "next_run_epoch": 1781431200,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 113,
+    "account_id": 100196,
+    "saved_card_ref": 203,
+    "target_product": "SV-FIXED-90D",
+    "frequency": "DAILY",
+    "recurring_amount": 1027.25,
+    "next_run_epoch": 1806681600,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 114,
+    "account_id": 100492,
+    "saved_card_ref": 492,
+    "target_product": "SV-FIXED-30D",
+    "frequency": "MONTHLY",
+    "recurring_amount": 2195.34,
+    "next_run_epoch": 1804424400,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 115,
+    "account_id": 100468,
+    "saved_card_ref": 460,
+    "target_product": "MF-CHAPEL-EQTY",
+    "frequency": "DAILY",
+    "recurring_amount": 25249.62,
+    "next_run_epoch": 1812610800,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 116,
+    "account_id": 100021,
+    "saved_card_ref": 24,
+    "target_product": "SV-FIXED-30D",
+    "frequency": "DAILY",
+    "recurring_amount": 927.61,
+    "next_run_epoch": 1826236800,
+    "is_enabled": "FALSE"
+  },
+  {
+    "rule_id": 117,
+    "account_id": 100224,
+    "saved_card_ref": 234,
+    "target_product": "MF-UNITED-FIXED",
+    "frequency": "DAILY",
+    "recurring_amount": 27485.17,
+    "next_run_epoch": 1775185200,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 118,
+    "account_id": 100301,
+    "saved_card_ref": 313,
+    "target_product": "SV-FLEXI-01",
+    "frequency": "WEEKLY",
+    "recurring_amount": 9651.7,
+    "next_run_epoch": 1796522400,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 119,
+    "account_id": 100482,
+    "saved_card_ref": 478,
+    "target_product": "MF-STANBIC-MMF",
+    "frequency": "MONTHLY",
+    "recurring_amount": 53765.28,
+    "next_run_epoch": 1790618400,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 120,
+    "account_id": 100473,
+    "saved_card_ref": 467,
+    "target_product": "MF-ARM-MMF",
+    "frequency": "MONTHLY",
+    "recurring_amount": 1924.85,
+    "next_run_epoch": 1808236800,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 121,
+    "account_id": 100114,
+    "saved_card_ref": 123,
+    "target_product": "MF-STANBIC-MMF",
+    "frequency": "MONTHLY",
+    "recurring_amount": 5433.56,
+    "next_run_epoch": 1780948800,
+    "is_enabled": "FALSE"
+  },
+  {
+    "rule_id": 122,
+    "account_id": 100121,
+    "saved_card_ref": 130,
+    "target_product": "SV-FLEXI-01",
+    "frequency": "WEEKLY",
+    "recurring_amount": 51877.21,
+    "next_run_epoch": 1771981200,
+    "is_enabled": "FALSE"
+  },
+  {
+    "rule_id": 123,
+    "account_id": 100438,
+    "saved_card_ref": 433,
+    "target_product": "SV-FLEXI-01",
+    "frequency": "MONTHLY",
+    "recurring_amount": 9739.87,
+    "next_run_epoch": 1779966000,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 124,
+    "account_id": 100038,
+    "saved_card_ref": 42,
+    "target_product": "SV-TARGET-01",
+    "frequency": "MONTHLY",
+    "recurring_amount": 9146.39,
+    "next_run_epoch": 1799262000,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 125,
+    "account_id": 100186,
+    "saved_card_ref": 194,
+    "target_product": "SV-FIXED-30D",
+    "frequency": "MONTHLY",
+    "recurring_amount": 9902.28,
+    "next_run_epoch": 1778716800,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 126,
+    "account_id": 100375,
+    "saved_card_ref": 374,
+    "target_product": "SV-FLEXI-01",
+    "frequency": "MONTHLY",
+    "recurring_amount": 1941.55,
+    "next_run_epoch": 1784181600,
+    "is_enabled": "FALSE"
+  },
+  {
+    "rule_id": 127,
+    "account_id": 100400,
+    "saved_card_ref": 401,
+    "target_product": "MF-COREONE-BALANCED",
+    "frequency": "DAILY",
+    "recurring_amount": 46008.05,
+    "next_run_epoch": 1812913200,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 128,
+    "account_id": 100119,
+    "saved_card_ref": 128,
+    "target_product": "SV-FLEXI-01",
+    "frequency": "MONTHLY",
+    "recurring_amount": 916.4,
+    "next_run_epoch": 1783951200,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 129,
+    "account_id": 100184,
+    "saved_card_ref": 192,
+    "target_product": "SV-TARGET-01",
+    "frequency": "MONTHLY",
+    "recurring_amount": 24032.7,
+    "next_run_epoch": 1784419200,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 130,
+    "account_id": 100210,
+    "saved_card_ref": 218,
+    "target_product": "TB-91D-2025B",
+    "frequency": "MONTHLY",
+    "recurring_amount": 23318.68,
+    "next_run_epoch": 1786528800,
+    "is_enabled": "FALSE"
+  },
+  {
+    "rule_id": 131,
+    "account_id": 100315,
+    "saved_card_ref": 322,
+    "target_product": "SV-FIXED-90D",
+    "frequency": "DAILY",
+    "recurring_amount": 9084.84,
+    "next_run_epoch": 1800684000,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 132,
+    "account_id": 100240,
+    "saved_card_ref": 250,
+    "target_product": "TB-182D-2026",
+    "frequency": "WEEKLY",
+    "recurring_amount": 104703.72,
+    "next_run_epoch": 1826503200,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 133,
+    "account_id": 100015,
+    "saved_card_ref": 18,
+    "target_product": "MF-CHAPEL-EQTY",
+    "frequency": "WEEKLY",
+    "recurring_amount": 2066.36,
+    "next_run_epoch": 1802696400,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 134,
+    "account_id": 100212,
+    "saved_card_ref": 221,
+    "target_product": "MF-COREONE-BALANCED",
+    "frequency": "DAILY",
+    "recurring_amount": 1043.42,
+    "next_run_epoch": 1809396000,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 135,
+    "account_id": 100094,
+    "saved_card_ref": 107,
+    "target_product": "SV-TARGET-01",
+    "frequency": "MONTHLY",
+    "recurring_amount": 26058.16,
+    "next_run_epoch": 1801688400,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 136,
+    "account_id": 100095,
+    "saved_card_ref": 108,
+    "target_product": "SV-FIXED-30D",
+    "frequency": "WEEKLY",
+    "recurring_amount": 51289.65,
+    "next_run_epoch": 1828537200,
+    "is_enabled": "true"
+  },
+  {
+    "rule_id": 137,
+    "account_id": 100022,
+    "saved_card_ref": 26,
+    "target_product": "MF-COREONE-BALANCED",
+    "frequency": "MONTHLY",
+    "recurring_amount": 22709.84,
+    "next_run_epoch": 1788901200,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 138,
+    "account_id": 100124,
+    "saved_card_ref": 131,
+    "target_product": "MF-UNITED-FIXED",
+    "frequency": "MONTHLY",
+    "recurring_amount": 9462.97,
+    "next_run_epoch": 1779055200,
+    "is_enabled": "FALSE"
+  },
+  {
+    "rule_id": 139,
+    "account_id": 100168,
+    "saved_card_ref": 175,
+    "target_product": "TB-91D-2026",
+    "frequency": "WEEKLY",
+    "recurring_amount": 94078.33,
+    "next_run_epoch": 1786442400,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 140,
+    "account_id": 100000,
+    "saved_card_ref": 1,
+    "target_product": "SV-FIXED-30D",
+    "frequency": "WEEKLY",
+    "recurring_amount": 4762.98,
+    "next_run_epoch": 1806001200,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 141,
+    "account_id": 100188,
+    "saved_card_ref": 196,
+    "target_product": "SV-TARGET-01",
+    "frequency": "WEEKLY",
+    "recurring_amount": 50812.84,
+    "next_run_epoch": 1772668800,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 142,
+    "account_id": 100052,
+    "saved_card_ref": 60,
+    "target_product": "MF-STANBIC-MMF",
+    "frequency": "DAILY",
+    "recurring_amount": 1037.74,
+    "next_run_epoch": 1814040000,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 143,
+    "account_id": 100419,
+    "saved_card_ref": 419,
+    "target_product": "TB-364D-2025",
+    "frequency": "WEEKLY",
+    "recurring_amount": 24532.93,
+    "next_run_epoch": 1777870800,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 144,
+    "account_id": 100024,
+    "saved_card_ref": 27,
+    "target_product": "TB-182D-2026",
+    "frequency": "DAILY",
+    "recurring_amount": 10692.79,
+    "next_run_epoch": 1782954000,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 145,
+    "account_id": 100455,
+    "saved_card_ref": 449,
+    "target_product": "TB-91D-2026",
+    "frequency": "WEEKLY",
+    "recurring_amount": 10452.45,
+    "next_run_epoch": 1826103600,
+    "is_enabled": "FALSE"
+  },
+  {
+    "rule_id": 146,
+    "account_id": 100141,
+    "saved_card_ref": 148,
+    "target_product": "MF-ARM-MMF",
+    "frequency": "MONTHLY",
+    "recurring_amount": 4837.87,
+    "next_run_epoch": 1772982000,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 147,
+    "account_id": 100174,
+    "saved_card_ref": 182,
+    "target_product": "MF-COREONE-BALANCED",
+    "frequency": "MONTHLY",
+    "recurring_amount": 9318.93,
+    "next_run_epoch": 1795532400,
+    "is_enabled": "FALSE"
+  },
+  {
+    "rule_id": 148,
+    "account_id": 100231,
+    "saved_card_ref": 241,
+    "target_product": "MF-ARM-MMF",
+    "frequency": "DAILY",
+    "recurring_amount": 2002.55,
+    "next_run_epoch": 1809691200,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 149,
+    "account_id": 100012,
+    "saved_card_ref": 16,
+    "target_product": "TB-91D-2026",
+    "frequency": "WEEKLY",
+    "recurring_amount": 1041.21,
+    "next_run_epoch": 1796306400,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 150,
+    "account_id": 100253,
+    "saved_card_ref": 262,
+    "target_product": "SV-FLEXI-01",
+    "frequency": "MONTHLY",
+    "recurring_amount": 47625.43,
+    "next_run_epoch": 1792810800,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 151,
+    "account_id": 100264,
+    "saved_card_ref": 274,
+    "target_product": "TB-91D-2026",
+    "frequency": "MONTHLY",
+    "recurring_amount": 109736.73,
+    "next_run_epoch": 1813924800,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 152,
+    "account_id": 100314,
+    "saved_card_ref": 321,
+    "target_product": "SV-FIXED-90D",
+    "frequency": "WEEKLY",
+    "recurring_amount": 1995.98,
+    "next_run_epoch": 1823806800,
+    "is_enabled": "true"
+  },
+  {
+    "rule_id": 153,
+    "account_id": 100389,
+    "saved_card_ref": 390,
+    "target_product": "SV-FLEXI-01",
+    "frequency": "DAILY",
+    "recurring_amount": 5124.12,
+    "next_run_epoch": 1791219600,
+    "is_enabled": "true"
+  },
+  {
+    "rule_id": 154,
+    "account_id": 100424,
+    "saved_card_ref": 424,
+    "target_product": "MF-CHAPEL-EQTY",
+    "frequency": "WEEKLY",
+    "recurring_amount": 2147.22,
+    "next_run_epoch": 1779562800,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 155,
+    "account_id": 100118,
+    "saved_card_ref": 127,
+    "target_product": "SV-TARGET-01",
+    "frequency": "MONTHLY",
+    "recurring_amount": 26817.91,
+    "next_run_epoch": 1813780800,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 156,
+    "account_id": 100498,
+    "saved_card_ref": 497,
+    "target_product": "TB-182D-2026",
+    "frequency": "MONTHLY",
+    "recurring_amount": 25986.24,
+    "next_run_epoch": 1796220000,
+    "is_enabled": "FALSE"
+  },
+  {
+    "rule_id": 157,
+    "account_id": 100493,
+    "saved_card_ref": 493,
+    "target_product": "MF-ARM-MMF",
+    "frequency": "MONTHLY",
+    "recurring_amount": 25031.65,
+    "next_run_epoch": 1773298800,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 158,
+    "account_id": 100095,
+    "saved_card_ref": 108,
+    "target_product": "SV-FIXED-30D",
+    "frequency": "MONTHLY",
+    "recurring_amount": 9171.75,
+    "next_run_epoch": 1813136400,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 159,
+    "account_id": 100158,
+    "saved_card_ref": 165,
+    "target_product": "TB-182D-2026",
+    "frequency": "MONTHLY",
+    "recurring_amount": 1047.11,
+    "next_run_epoch": 1789138800,
+    "is_enabled": "true"
+  },
+  {
+    "rule_id": 160,
+    "account_id": 100030,
+    "saved_card_ref": 34,
+    "target_product": "MF-UNITED-FIXED",
+    "frequency": "MONTHLY",
+    "recurring_amount": 9348.46,
+    "next_run_epoch": 1798351200,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 161,
+    "account_id": 100075,
+    "saved_card_ref": 87,
+    "target_product": "TB-91D-2026",
+    "frequency": "WEEKLY",
+    "recurring_amount": 10064.59,
+    "next_run_epoch": 1829804400,
+    "is_enabled": "FALSE"
+  },
+  {
+    "rule_id": 162,
+    "account_id": 100108,
+    "saved_card_ref": 118,
+    "target_product": "MF-UNITED-FIXED",
+    "frequency": "WEEKLY",
+    "recurring_amount": 25900.36,
+    "next_run_epoch": 1820260800,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 163,
+    "account_id": 100177,
+    "saved_card_ref": 187,
+    "target_product": "TB-364D-2025",
+    "frequency": "MONTHLY",
+    "recurring_amount": 2156.19,
+    "next_run_epoch": 1790809200,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 164,
+    "account_id": 100141,
+    "saved_card_ref": 148,
+    "target_product": "SV-FIXED-30D",
+    "frequency": "MONTHLY",
+    "recurring_amount": 25743.8,
+    "next_run_epoch": 1799402400,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 165,
+    "account_id": 100068,
+    "saved_card_ref": 79,
+    "target_product": "SV-FLEXI-01",
+    "frequency": "WEEKLY",
+    "recurring_amount": 94487.47,
+    "next_run_epoch": 1788004800,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 166,
+    "account_id": 100143,
+    "saved_card_ref": 152,
+    "target_product": "SV-FLEXI-01",
+    "frequency": "WEEKLY",
+    "recurring_amount": 25233.45,
+    "next_run_epoch": 1821848400,
+    "is_enabled": "FALSE"
+  },
+  {
+    "rule_id": 167,
+    "account_id": 100476,
+    "saved_card_ref": 473,
+    "target_product": "MF-UNITED-FIXED",
+    "frequency": "MONTHLY",
+    "recurring_amount": 2018.78,
+    "next_run_epoch": 1813672800,
+    "is_enabled": "FALSE"
+  },
+  {
+    "rule_id": 168,
+    "account_id": 100176,
+    "saved_card_ref": 186,
+    "target_product": "TB-91D-2025B",
+    "frequency": "MONTHLY",
+    "recurring_amount": 25339.69,
+    "next_run_epoch": 1790460000,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 169,
+    "account_id": 100277,
+    "saved_card_ref": 287,
+    "target_product": "SV-FIXED-90D",
+    "frequency": "MONTHLY",
+    "recurring_amount": 97646.03,
+    "next_run_epoch": 1767618000,
+    "is_enabled": "FALSE"
+  },
+  {
+    "rule_id": 170,
+    "account_id": 100146,
+    "saved_card_ref": 154,
+    "target_product": "SV-TARGET-01",
+    "frequency": "WEEKLY",
+    "recurring_amount": 51904.74,
+    "next_run_epoch": 1818504000,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 171,
+    "account_id": 100226,
+    "saved_card_ref": 236,
+    "target_product": "SV-FIXED-30D",
+    "frequency": "MONTHLY",
+    "recurring_amount": 1028.15,
+    "next_run_epoch": 1806894000,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 172,
+    "account_id": 100354,
+    "saved_card_ref": 356,
+    "target_product": "SV-FIXED-30D",
+    "frequency": "DAILY",
+    "recurring_amount": 1068.76,
+    "next_run_epoch": 1773118800,
+    "is_enabled": "FALSE"
+  },
+  {
+    "rule_id": 173,
+    "account_id": 100467,
+    "saved_card_ref": 459,
+    "target_product": "MF-COREONE-BALANCED",
+    "frequency": "MONTHLY",
+    "recurring_amount": 9383.07,
+    "next_run_epoch": 1801922400,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 174,
+    "account_id": 100039,
+    "saved_card_ref": 43,
+    "target_product": "SV-TARGET-01",
+    "frequency": "MONTHLY",
+    "recurring_amount": 51469.98,
+    "next_run_epoch": 1815224400,
+    "is_enabled": "FALSE"
+  },
+  {
+    "rule_id": 175,
+    "account_id": 100325,
+    "saved_card_ref": 329,
+    "target_product": "SV-TARGET-01",
+    "frequency": "WEEKLY",
+    "recurring_amount": 1848.47,
+    "next_run_epoch": 1773630000,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 176,
+    "account_id": 100269,
+    "saved_card_ref": 279,
+    "target_product": "MF-CHAPEL-EQTY",
+    "frequency": "DAILY",
+    "recurring_amount": 4774.59,
+    "next_run_epoch": 1824076800,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 177,
+    "account_id": 100004,
+    "saved_card_ref": 9,
+    "target_product": "TB-182D-2026",
+    "frequency": "MONTHLY",
+    "recurring_amount": 2034.37,
+    "next_run_epoch": 1812340800,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 178,
+    "account_id": 100483,
+    "saved_card_ref": 480,
+    "target_product": "SV-TARGET-01",
+    "frequency": "DAILY",
+    "recurring_amount": 47929.72,
+    "next_run_epoch": 1791187200,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 179,
+    "account_id": 100303,
+    "saved_card_ref": 315,
+    "target_product": "SV-FLEXI-01",
+    "frequency": "MONTHLY",
+    "recurring_amount": 98246.75,
+    "next_run_epoch": 1801270800,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 180,
+    "account_id": 100489,
+    "saved_card_ref": 488,
+    "target_product": "TB-91D-2026",
+    "frequency": "WEEKLY",
+    "recurring_amount": 47679.02,
+    "next_run_epoch": 1793811600,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 181,
+    "account_id": 100459,
+    "saved_card_ref": 451,
+    "target_product": "MF-UNITED-FIXED",
+    "frequency": "WEEKLY",
+    "recurring_amount": 1017.31,
+    "next_run_epoch": 1777014000,
+    "is_enabled": "FALSE"
+  },
+  {
+    "rule_id": 182,
+    "account_id": 100342,
+    "saved_card_ref": 346,
+    "target_product": "TB-91D-2026",
+    "frequency": "DAILY",
+    "recurring_amount": 10301.58,
+    "next_run_epoch": 1768140000,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 183,
+    "account_id": 100018,
+    "saved_card_ref": 21,
+    "target_product": "TB-182D-2026",
+    "frequency": "MONTHLY",
+    "recurring_amount": 25903.9,
+    "next_run_epoch": 1776585600,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 184,
+    "account_id": 100334,
+    "saved_card_ref": 339,
+    "target_product": "SV-FIXED-90D",
+    "frequency": "MONTHLY",
+    "recurring_amount": 4551.51,
+    "next_run_epoch": 1792771200,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 185,
+    "account_id": 100018,
+    "saved_card_ref": 21,
+    "target_product": "TB-364D-2025",
+    "frequency": "MONTHLY",
+    "recurring_amount": 26911.48,
+    "next_run_epoch": 1780848000,
+    "is_enabled": "FALSE"
+  },
+  {
+    "rule_id": 186,
+    "account_id": 100125,
+    "saved_card_ref": 132,
+    "target_product": "TB-91D-2025B",
+    "frequency": "WEEKLY",
+    "recurring_amount": 4538.67,
+    "next_run_epoch": 1817139600,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 187,
+    "account_id": 100446,
+    "saved_card_ref": 441,
+    "target_product": "MF-STANBIC-MMF",
+    "frequency": "DAILY",
+    "recurring_amount": 1032.5,
+    "next_run_epoch": 1783738800,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 188,
+    "account_id": 100119,
+    "saved_card_ref": 128,
+    "target_product": "SV-FIXED-30D",
+    "frequency": "WEEKLY",
+    "recurring_amount": 94638.97,
+    "next_run_epoch": 1775275200,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 189,
+    "account_id": 100025,
+    "saved_card_ref": 28,
+    "target_product": "MF-CHAPEL-EQTY",
+    "frequency": "MONTHLY",
+    "recurring_amount": 9771.51,
+    "next_run_epoch": 1801396800,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 190,
+    "account_id": 100002,
+    "saved_card_ref": 5,
+    "target_product": "TB-91D-2025B",
+    "frequency": "DAILY",
+    "recurring_amount": 10803.23,
+    "next_run_epoch": 1792648800,
+    "is_enabled": "FALSE"
+  },
+  {
+    "rule_id": 191,
+    "account_id": 100358,
+    "saved_card_ref": 360,
+    "target_product": "TB-91D-2026",
+    "frequency": "DAILY",
+    "recurring_amount": 97924.54,
+    "next_run_epoch": 1779933600,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 192,
+    "account_id": 100039,
+    "saved_card_ref": 43,
+    "target_product": "MF-CHAPEL-EQTY",
+    "frequency": "MONTHLY",
+    "recurring_amount": 50180.32,
+    "next_run_epoch": 1767495600,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 193,
+    "account_id": 100280,
+    "saved_card_ref": 289,
+    "target_product": "TB-91D-2025B",
+    "frequency": "MONTHLY",
+    "recurring_amount": 1967.83,
+    "next_run_epoch": 1791687600,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 194,
+    "account_id": 100331,
+    "saved_card_ref": 335,
+    "target_product": "TB-91D-2026",
+    "frequency": "WEEKLY",
+    "recurring_amount": 23380.23,
+    "next_run_epoch": 1773129600,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 195,
+    "account_id": 100048,
+    "saved_card_ref": 55,
+    "target_product": "TB-91D-2026",
+    "frequency": "MONTHLY",
+    "recurring_amount": 5211.05,
+    "next_run_epoch": 1808859600,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 196,
+    "account_id": 100024,
+    "saved_card_ref": 27,
+    "target_product": "TB-364D-2025",
+    "frequency": "MONTHLY",
+    "recurring_amount": 25353.07,
+    "next_run_epoch": 1769835600,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 197,
+    "account_id": 100180,
+    "saved_card_ref": 189,
+    "target_product": "MF-UNITED-FIXED",
+    "frequency": "MONTHLY",
+    "recurring_amount": 1099.04,
+    "next_run_epoch": 1792465200,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 198,
+    "account_id": 100293,
+    "saved_card_ref": 306,
+    "target_product": "MF-CHAPEL-EQTY",
+    "frequency": "MONTHLY",
+    "recurring_amount": 53914.55,
+    "next_run_epoch": 1820847600,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 199,
+    "account_id": 100182,
+    "saved_card_ref": 190,
+    "target_product": "MF-COREONE-BALANCED",
+    "frequency": "MONTHLY",
+    "recurring_amount": 26411.41,
+    "next_run_epoch": 1784595600,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 200,
+    "account_id": 100262,
+    "saved_card_ref": 272,
+    "target_product": "SV-FIXED-90D",
+    "frequency": "MONTHLY",
+    "recurring_amount": 100493.29,
+    "next_run_epoch": 1773936000,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 201,
+    "account_id": 100039,
+    "saved_card_ref": 43,
+    "target_product": "MF-UNITED-FIXED",
+    "frequency": "MONTHLY",
+    "recurring_amount": 27144.37,
+    "next_run_epoch": 1796374800,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 202,
+    "account_id": 100352,
+    "saved_card_ref": 354,
+    "target_product": "SV-FIXED-90D",
+    "frequency": "MONTHLY",
+    "recurring_amount": 4851.28,
+    "next_run_epoch": 1768222800,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 203,
+    "account_id": 100043,
+    "saved_card_ref": 50,
+    "target_product": "TB-91D-2025B",
+    "frequency": "MONTHLY",
+    "recurring_amount": 48882.54,
+    "next_run_epoch": 1802829600,
+    "is_enabled": "true"
+  },
+  {
+    "rule_id": 204,
+    "account_id": 100346,
+    "saved_card_ref": 349,
+    "target_product": "MF-STANBIC-MMF",
+    "frequency": "MONTHLY",
+    "recurring_amount": 93113.75,
+    "next_run_epoch": 1813798800,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 205,
+    "account_id": 100477,
+    "saved_card_ref": 474,
+    "target_product": "TB-91D-2025B",
+    "frequency": "WEEKLY",
+    "recurring_amount": 23614.46,
+    "next_run_epoch": 1794283200,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 206,
+    "account_id": 100315,
+    "saved_card_ref": 322,
+    "target_product": "MF-COREONE-BALANCED",
+    "frequency": "WEEKLY",
+    "recurring_amount": 4812.31,
+    "next_run_epoch": 1774036800,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 207,
+    "account_id": 100182,
+    "saved_card_ref": 190,
+    "target_product": "MF-UNITED-FIXED",
+    "frequency": "MONTHLY",
+    "recurring_amount": 1009.4,
+    "next_run_epoch": 1829700000,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 208,
+    "account_id": 100209,
+    "saved_card_ref": 216,
+    "target_product": "TB-182D-2026",
+    "frequency": "MONTHLY",
+    "recurring_amount": 2101.31,
+    "next_run_epoch": 1823857200,
+    "is_enabled": "FALSE"
+  },
+  {
+    "rule_id": 209,
+    "account_id": 100198,
+    "saved_card_ref": 205,
+    "target_product": "MF-CHAPEL-EQTY",
+    "frequency": "WEEKLY",
+    "recurring_amount": 1032.73,
+    "next_run_epoch": 1820790000,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 210,
+    "account_id": 100406,
+    "saved_card_ref": 406,
+    "target_product": "MF-STANBIC-MMF",
+    "frequency": "MONTHLY",
+    "recurring_amount": 929.22,
+    "next_run_epoch": 1815220800,
+    "is_enabled": "FALSE"
+  },
+  {
+    "rule_id": 211,
+    "account_id": 100107,
+    "saved_card_ref": 117,
+    "target_product": "MF-UNITED-FIXED",
+    "frequency": "MONTHLY",
+    "recurring_amount": 49784.14,
+    "next_run_epoch": 1830031200,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 212,
+    "account_id": 100002,
+    "saved_card_ref": 5,
+    "target_product": "SV-FIXED-30D",
+    "frequency": "DAILY",
+    "recurring_amount": 1806.17,
+    "next_run_epoch": 1807444800,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 213,
+    "account_id": 100179,
+    "saved_card_ref": 188,
+    "target_product": "TB-91D-2025B",
+    "frequency": "MONTHLY",
+    "recurring_amount": 1038.78,
+    "next_run_epoch": 1815346800,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 214,
+    "account_id": 100305,
+    "saved_card_ref": 317,
+    "target_product": "TB-182D-2026",
+    "frequency": "MONTHLY",
+    "recurring_amount": 9640.11,
+    "next_run_epoch": 1818129600,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 215,
+    "account_id": 100096,
+    "saved_card_ref": 109,
+    "target_product": "TB-182D-2026",
+    "frequency": "MONTHLY",
+    "recurring_amount": 47991.98,
+    "next_run_epoch": 1813780800,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 216,
+    "account_id": 100469,
+    "saved_card_ref": 462,
+    "target_product": "TB-364D-2025",
+    "frequency": "MONTHLY",
+    "recurring_amount": 98259.03,
+    "next_run_epoch": 1773385200,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 217,
+    "account_id": 100090,
+    "saved_card_ref": 101,
+    "target_product": "SV-FIXED-30D",
+    "frequency": "MONTHLY",
+    "recurring_amount": 964.31,
+    "next_run_epoch": 1805000400,
+    "is_enabled": "FALSE"
+  },
+  {
+    "rule_id": 218,
+    "account_id": 100061,
+    "saved_card_ref": 70,
+    "target_product": "SV-FIXED-30D",
+    "frequency": "WEEKLY",
+    "recurring_amount": 24658.76,
+    "next_run_epoch": 1770361200,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 219,
+    "account_id": 100137,
+    "saved_card_ref": 142,
+    "target_product": "MF-COREONE-BALANCED",
+    "frequency": "MONTHLY",
+    "recurring_amount": 9971.92,
+    "next_run_epoch": 1817463600,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 220,
+    "account_id": 100045,
+    "saved_card_ref": 53,
+    "target_product": "MF-STANBIC-MMF",
+    "frequency": "WEEKLY",
+    "recurring_amount": 2027.37,
+    "next_run_epoch": 1827064800,
+    "is_enabled": "true"
+  },
+  {
+    "rule_id": 221,
+    "account_id": 100264,
+    "saved_card_ref": 274,
+    "target_product": "SV-TARGET-01",
+    "frequency": "DAILY",
+    "recurring_amount": 1097.84,
+    "next_run_epoch": 1783209600,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 222,
+    "account_id": 100019,
+    "saved_card_ref": 22,
+    "target_product": "TB-182D-2026",
+    "frequency": "MONTHLY",
+    "recurring_amount": 942.99,
+    "next_run_epoch": 1803621600,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 223,
+    "account_id": 100071,
+    "saved_card_ref": 81,
+    "target_product": "TB-364D-2025",
+    "frequency": "WEEKLY",
+    "recurring_amount": 2130.96,
+    "next_run_epoch": 1803319200,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 224,
+    "account_id": 100238,
+    "saved_card_ref": 247,
+    "target_product": "MF-COREONE-BALANCED",
+    "frequency": "MONTHLY",
+    "recurring_amount": 9731.63,
+    "next_run_epoch": 1822989600,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 225,
+    "account_id": 100488,
+    "saved_card_ref": 487,
+    "target_product": "SV-FIXED-90D",
+    "frequency": "MONTHLY",
+    "recurring_amount": 1863.32,
+    "next_run_epoch": 1796968800,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 226,
+    "account_id": 100324,
+    "saved_card_ref": 328,
+    "target_product": "MF-COREONE-BALANCED",
+    "frequency": "WEEKLY",
+    "recurring_amount": 5207.42,
+    "next_run_epoch": 1802563200,
+    "is_enabled": "false"
+  },
+  {
+    "rule_id": 227,
+    "account_id": 100095,
+    "saved_card_ref": 108,
+    "target_product": "SV-TARGET-01",
+    "frequency": "WEEKLY",
+    "recurring_amount": 965.85,
+    "next_run_epoch": 1829491200,
+    "is_enabled": "FALSE"
+  },
+  {
+    "rule_id": 228,
+    "account_id": 100169,
+    "saved_card_ref": 176,
+    "target_product": "SV-FIXED-90D",
+    "frequency": "DAILY",
+    "recurring_amount": 46847.23,
+    "next_run_epoch": 1802599200,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 229,
+    "account_id": 100329,
+    "saved_card_ref": 332,
+    "target_product": "SV-TARGET-01",
+    "frequency": "MONTHLY",
+    "recurring_amount": 2049.94,
+    "next_run_epoch": 1785643200,
+    "is_enabled": "FALSE"
+  },
+  {
+    "rule_id": 230,
+    "account_id": 100172,
+    "saved_card_ref": 180,
+    "target_product": "TB-182D-2026",
+    "frequency": "MONTHLY",
+    "recurring_amount": 100541.48,
+    "next_run_epoch": 1803888000,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 231,
+    "account_id": 100497,
+    "saved_card_ref": 496,
+    "target_product": "TB-182D-2026",
+    "frequency": "MONTHLY",
+    "recurring_amount": 22575.38,
+    "next_run_epoch": 1793257200,
+    "is_enabled": "true"
+  },
+  {
+    "rule_id": 232,
+    "account_id": 100040,
+    "saved_card_ref": 44,
+    "target_product": "SV-TARGET-01",
+    "frequency": "WEEKLY",
+    "recurring_amount": 4541.86,
+    "next_run_epoch": 1795111200,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 233,
+    "account_id": 100135,
+    "saved_card_ref": 141,
+    "target_product": "MF-UNITED-FIXED",
+    "frequency": "MONTHLY",
+    "recurring_amount": 1834.15,
+    "next_run_epoch": 1809547200,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 234,
+    "account_id": 100384,
+    "saved_card_ref": 383,
+    "target_product": "MF-UNITED-FIXED",
+    "frequency": "MONTHLY",
+    "recurring_amount": 24150.24,
+    "next_run_epoch": 1812301200,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 235,
+    "account_id": 100260,
+    "saved_card_ref": 270,
+    "target_product": "SV-FIXED-90D",
+    "frequency": "MONTHLY",
+    "recurring_amount": 9202.73,
+    "next_run_epoch": 1810328400,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 236,
+    "account_id": 100189,
+    "saved_card_ref": 197,
+    "target_product": "MF-CHAPEL-EQTY",
+    "frequency": "MONTHLY",
+    "recurring_amount": 4522.08,
+    "next_run_epoch": 1789113600,
+    "is_enabled": "FALSE"
+  },
+  {
+    "rule_id": 237,
+    "account_id": 100317,
+    "saved_card_ref": 323,
+    "target_product": "MF-COREONE-BALANCED",
+    "frequency": "MONTHLY",
+    "recurring_amount": 2081.95,
+    "next_run_epoch": 1791014400,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 238,
+    "account_id": 100032,
+    "saved_card_ref": 36,
+    "target_product": "TB-364D-2025",
+    "frequency": "MONTHLY",
+    "recurring_amount": 52359.64,
+    "next_run_epoch": 1779174000,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 239,
+    "account_id": 100107,
+    "saved_card_ref": 117,
+    "target_product": "MF-ARM-MMF",
+    "frequency": "WEEKLY",
+    "recurring_amount": 107822.46,
+    "next_run_epoch": 1785484800,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 240,
+    "account_id": 100171,
+    "saved_card_ref": 179,
+    "target_product": "SV-FIXED-30D",
+    "frequency": "MONTHLY",
+    "recurring_amount": 4987.84,
+    "next_run_epoch": 1778911200,
+    "is_enabled": "true"
+  },
+  {
+    "rule_id": 241,
+    "account_id": 100168,
+    "saved_card_ref": 175,
+    "target_product": "TB-91D-2026",
+    "frequency": "MONTHLY",
+    "recurring_amount": 1941.29,
+    "next_run_epoch": 1791345600,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 242,
+    "account_id": 100422,
+    "saved_card_ref": 422,
+    "target_product": "SV-TARGET-01",
+    "frequency": "MONTHLY",
+    "recurring_amount": 948.36,
+    "next_run_epoch": 1797368400,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 243,
+    "account_id": 100074,
+    "saved_card_ref": 85,
+    "target_product": "SV-FIXED-30D",
+    "frequency": "MONTHLY",
+    "recurring_amount": 950.19,
+    "next_run_epoch": 1818684000,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 244,
+    "account_id": 100487,
+    "saved_card_ref": 485,
+    "target_product": "SV-FIXED-90D",
+    "frequency": "DAILY",
+    "recurring_amount": 25566.99,
+    "next_run_epoch": 1783976400,
+    "is_enabled": "FALSE"
+  },
+  {
+    "rule_id": 245,
+    "account_id": 100305,
+    "saved_card_ref": 317,
+    "target_product": "MF-STANBIC-MMF",
+    "frequency": "MONTHLY",
+    "recurring_amount": 25526.92,
+    "next_run_epoch": 1829203200,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 246,
+    "account_id": 100148,
+    "saved_card_ref": 156,
+    "target_product": "MF-CHAPEL-EQTY",
+    "frequency": "MONTHLY",
+    "recurring_amount": 1097.3,
+    "next_run_epoch": 1826625600,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 247,
+    "account_id": 100398,
+    "saved_card_ref": 399,
+    "target_product": "SV-FLEXI-01",
+    "frequency": "WEEKLY",
+    "recurring_amount": 9293.44,
+    "next_run_epoch": 1781971200,
+    "is_enabled": "true"
+  },
+  {
+    "rule_id": 248,
+    "account_id": 100363,
+    "saved_card_ref": 365,
+    "target_product": "TB-91D-2025B",
+    "frequency": "MONTHLY",
+    "recurring_amount": 5312.87,
+    "next_run_epoch": 1793271600,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 249,
+    "account_id": 100015,
+    "saved_card_ref": 18,
+    "target_product": "TB-364D-2025",
+    "frequency": "WEEKLY",
+    "recurring_amount": 1030.06,
+    "next_run_epoch": 1782190800,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 250,
+    "account_id": 100429,
+    "saved_card_ref": 426,
+    "target_product": "SV-FLEXI-01",
+    "frequency": "MONTHLY",
+    "recurring_amount": 1076.18,
+    "next_run_epoch": 1802001600,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 251,
+    "account_id": 100223,
+    "saved_card_ref": 233,
+    "target_product": "MF-COREONE-BALANCED",
+    "frequency": "MONTHLY",
+    "recurring_amount": 9640.67,
+    "next_run_epoch": 1791140400,
+    "is_enabled": "true"
+  },
+  {
+    "rule_id": 252,
+    "account_id": 100193,
+    "saved_card_ref": 201,
+    "target_product": "MF-STANBIC-MMF",
+    "frequency": "MONTHLY",
+    "recurring_amount": 1997.75,
+    "next_run_epoch": 1815922800,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 253,
+    "account_id": 100119,
+    "saved_card_ref": 128,
+    "target_product": "SV-FIXED-30D",
+    "frequency": "DAILY",
+    "recurring_amount": 1825.81,
+    "next_run_epoch": 1794787200,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 254,
+    "account_id": 100329,
+    "saved_card_ref": 332,
+    "target_product": "MF-STANBIC-MMF",
+    "frequency": "MONTHLY",
+    "recurring_amount": 1049.49,
+    "next_run_epoch": 1823778000,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 255,
+    "account_id": 100045,
+    "saved_card_ref": 53,
+    "target_product": "TB-91D-2025B",
+    "frequency": "MONTHLY",
+    "recurring_amount": 952.53,
+    "next_run_epoch": 1786341600,
+    "is_enabled": "FALSE"
+  },
+  {
+    "rule_id": 256,
+    "account_id": 100137,
+    "saved_card_ref": 142,
+    "target_product": "SV-FIXED-30D",
+    "frequency": "DAILY",
+    "recurring_amount": 4999.42,
+    "next_run_epoch": 1794294000,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 257,
+    "account_id": 100267,
+    "saved_card_ref": 277,
+    "target_product": "MF-UNITED-FIXED",
+    "frequency": "WEEKLY",
+    "recurring_amount": 2109.53,
+    "next_run_epoch": 1790996400,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 258,
+    "account_id": 100342,
+    "saved_card_ref": 346,
+    "target_product": "TB-91D-2026",
+    "frequency": "MONTHLY",
+    "recurring_amount": 1822.5,
+    "next_run_epoch": 1785726000,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 259,
+    "account_id": 100049,
+    "saved_card_ref": 56,
+    "target_product": "MF-STANBIC-MMF",
+    "frequency": "MONTHLY",
+    "recurring_amount": 4664.86,
+    "next_run_epoch": 1827302400,
+    "is_enabled": "TRUE"
+  },
+  {
+    "rule_id": 260,
+    "account_id": 100374,
+    "saved_card_ref": 373,
+    "target_product": "SV-FIXED-90D",
+    "frequency": "MONTHLY",
+    "recurring_amount": 4735.81,
+    "next_run_epoch": 1819342800,
+    "is_enabled": "FALSE"
+  }
+]
