@@ -1,122 +1,159 @@
-# AltSchool Africa - Wealth \& Investment Analytics
+# Wealth & Investment Analytics
 
-**Learner:** Victor Ikudaisi  
-**AltSchool ID:** ALT/SOD/TIN/025/0021  
-**Selected use cases:** 1, 2, 3, 4 and 8  
-**Primary tools:** PostgreSQL, pgAdmin 4 and Microsoft Power BI
+### Understanding wallet activity, investment exposure and recurring investment behaviour
 
-## Purpose
+**PostgreSQL · Power BI · DAX · Power Query**
 
-This ZIP is the supporting-work submission for the combined wealth and
-investment analytics capstone. It provides original SQL, reproducible
-analysis queries, reference DAX, source JSON records and calculation checks.
-The separately submitted consolidated project report and dashboard PDF
-remain the primary presentation deliverables.
+Developed by **Victor Ikudaisi** as an AltSchool Africa School of Data capstone project using synthetic financial data.
 
-## Folder guide
+## Project Overview
 
-|Folder|Contents|
-|-|-|
-|SQL/original|Original PostgreSQL data-loading and EDA scripts provided or used in the project|
-|SQL/analysis|Organized read-only queries for profiling, standardization and the five selected cases|
-|SQL/reference\_only|Alternative project schema; supplied for context, not for execution|
-|PowerBI|Reference DAX calculations for the date table and report measures|
-|Data|The six original synthetic JSON datasets|
-|Documentation|Metric definitions, validation findings and data-quality limitations|
+A wealth platform needs a clear view of how customers fund their wallets, allocate investments and participate in recurring investment plans. That view depends on consistent calculations and an understanding of what the underlying records can reliably explain.
 
-## Safe reproduction sequence
+This project combines PostgreSQL analysis with Power BI reporting to investigate wallet movements, investment exposure, maturity profiles and auto-invest behaviour.
 
-1. **Use a new empty PostgreSQL database.** Inspect the original
-SQL/original/investment\_data\_load.sql before running it. It starts with
-DROP TABLE statements, including CASCADE, and will remove existing tables
-with the indicated names. Never execute it in a database containing work
-you need to preserve.
-2. Verify the six source tables are loaded. The original loading script
-creates them in dependency-safe order, then inserts the synthetic data.
-3. Run SQL/original/wealth\_analytics\_eda.sql for the source exploratory audit
-and SQL/analysis/01\_eda\_and\_integrity.sql for consolidated checks.
-4. Inspect SQL/analysis/02\_cleaning\_and\_currency.sql. Its SELECT statements
-demonstrate status, date, epoch and NGN standardization; they do not create
-or overwrite cleaned tables.
-5. Run SQL/analysis/03 through 06 for Use Cases 1-4. Case 1 remains a
-diagnostic pending the opening-balance business rule; Case 3 uses a fixed
-November 2026 review month for reproducibility.
-6. Run SQL/analysis/07\_use\_case\_08\_dashboard\_support.sql for dashboard
-supporting datasets.
-7. In Power BI, import the required clean/source tables, establish
-one-to-many relationships, create/mark the date table, and paste each
-measure from PowerBI/power\_bi\_reference\_measures.dax **individually**.
-Adjust table/column names to match the saved Power BI model; the DAX file
-is a documented reconstruction, not an exported PBIX measure definition.
-8. Compare results to Documentation/VALIDATION\_RESULTS.md and apply the
-documented limitations before interpreting balances or AUM.
+The work connects data preparation, quality checks, financial calculations and interactive reporting, with assumptions documented alongside the results.
 
-## Source table names and keys
+[View Dashboard Report](PowerBI/Exported_Dashboard_Pages.pdf) ·
+[Explore SQL Analysis](SQL/analysis) ·
+[Review Validation Findings](Documentation/VALIDATION_RESULTS.md)
 
-The original PostgreSQL source tables include case-sensitive names:
+## Business Questions
 
-* public."Accounts\_Master" (account\_id)
-* public.wallet\_transactions (acct\_no -> account\_id)
-* public.investment\_products ("Product\_ID")
-* public."Portfolio\_Holdings" (account\_fk -> account\_id, prod\_code -> "Product\_ID")
-* public.payment\_methods (user\_id -> account\_id)
-* public.auto\_invest\_rules (account\_id; saved\_card\_ref -> card\_id)
+- How do recorded wallet balances compare with movements in the transaction history?
+- What investment principal is associated with customers at different KYC levels?
+- How are estimated remaining holdings distributed across maturity periods?
+- How widely is auto-invest used among customers with saved payment cards?
+- What patterns emerge across wallet funding, investment activity and payment outcomes?
 
-Cleaned working copies used during Power BI preparation were named
-accounts\_master\_clean and wallet\_transactions\_clean. The SQL analysis files
-read the raw tables so they do not depend on a specific cleaned-table schema.
+## Data & Tools
 
-## Calculation rules
+The analysis uses six synthetic datasets representing a wealth and investment platform. All financial amounts are treated as **Nigerian naira (NGN)**.
 
-* All financial amounts are labelled **NGN**, as confirmed during the project.
-No foreign-exchange conversion was performed.
-* Successful deposits and investment redemptions increase wallet movement;
-successful withdrawals and investment purchases decrease it.
-* Investment exposure uses positive net units and proportional remaining
-purchase principal. It is **not** a mark-to-market AUM valuation.
-* Auto-invest adoption is measured against unique **saved-card customers**,
-not all registered customers.
-* The projected weekly auto-invest amount assumes every enabled rule runs:
-7 x daily + weekly + (12/52) x monthly.
-* Monthly wallet funding includes successful DEPOSIT and WITHDRAWAL
-transactions only.
+| Dataset | Analytical role |
+|---|---|
+| Accounts Master | Customer accounts, wallet snapshots and KYC attributes |
+| Wallet Transactions | Wallet movements and transaction outcomes |
+| Investment Products | Product characteristics and investment terms |
+| Portfolio Holdings | Investment activity and customer-product positions |
+| Payment Methods | Saved payment cards and customer relationships |
+| Auto-Invest Rules | Investment schedules, amounts and rule status |
 
-## Status and analytical cautions
+| Tool | Purpose |
+|---|---|
+| PostgreSQL | Data loading, validation, transformation and analysis |
+| pgAdmin 4 | SQL execution and database inspection |
+| Power Query | Data preparation for reporting |
+| Power BI | Data modelling and interactive dashboards |
+| DAX | Report measures, KPIs and date-based analysis |
 
-1. **Use Case 1:** No original opening-wallet ledger was provided; the
-difference between a recorded wallet snapshot and transaction movements
-is provisional. Four duplicated payment references also require review.
-2. **Use Case 2:** 806 account-product combinations have negative net units.
-The principal estimate excludes those positions.
-3. **Use Case 3:** The source draft's gross maturity totals included both
-BUY and SELL records as positive principal. The refined maturity schedule
-estimates remaining positive holdings, not contractual redemption cash.
-4. **Use Case 4:** The correct saved-card denominator is 400 customers.
-Scheduled weekly volume is an estimate, not settled payment volume.
-5. **Use Case 8:** The two exported dashboard pages demonstrate broad wallet,
-investment and payment analytics. A true historical monthly AUM valuation,
-a KYC filter and scheduled-refresh proof cannot be established from the
-supplied export alone.
+## Analytical Approach
 
-### Important difference between schema files
+### Data Preparation & Quality
 
-SQL/reference\_only/Investment\_Business\_Schema.sql is an earlier illustrative
-schema containing DROP statements and a unique-reference constraint. It is
-**not interchangeable** with the actual data load because the dataset contains
-duplicate gateway references. Do not execute this reference-only script.
+Profiled the source tables and checked identifiers, relationships, transaction references, dates, statuses and financial fields.
 
-## Evidence provenance
+Standardisation queries address inconsistent representations while preserving the original source records.
 
-* SQL/original and Data contain original supplied files.
-* SQL/analysis and PowerBI are consolidated or refined supporting scripts
-based on the project's analytical logic. They are provided to support
-reproducibility and may not be identical line-for-line to prior screenshots.
-* Numeric summary checks were independently recalculated from the six source
-JSON files with decimal arithmetic. The review did not change source data.
-* No Python notebook or PBIX file is presented as an original working file.
+### Wallet Reconciliation
 
-## Submitted files
+Compared recorded wallet snapshots with net movements from successful transactions:
 
-The ZIP includes a SHA-256 checksum manifest. The separate final methodology
-PDF contains the SQL explanations, calculations, limitations and Power BI logic.
+- Deposits and investment redemptions increase wallet movement.
+- Withdrawals and investment purchases decrease wallet movement.
 
+The result is a reconciliation diagnostic. A missing opening-balance ledger prevents a definitive reconstruction of wallet balances.
+
+### Investment Exposure & KYC
+
+Estimated remaining investment principal using positive net units and proportional purchase principal, then examined exposure by customer KYC attributes.
+
+This measure represents estimated remaining principal rather than current market value.
+
+### Maturity Analysis
+
+Organised estimated remaining positive holdings into a maturity schedule to explore the timing of investment exposure.
+
+The SQL uses a fixed November 2026 review month for reproducibility. The schedule does not represent guaranteed redemption cash flows.
+
+### Auto-Invest Behaviour
+
+Examined enabled recurring investment rules and adoption among customers with saved cards.
+
+Estimated weekly scheduled volume uses:
+
+**7 × daily amounts + weekly amounts + (12 ÷ 52) × monthly amounts**
+
+This is a scheduling estimate rather than a measure of completed payments.
+
+### Dashboard Development
+
+Built two Power BI report pages covering wallet, investment and transaction activity.
+
+The reports provide views of balances, investment principal, asset allocation, transaction trends, purchases, redemptions and wallet inflows and outflows.
+
+## Findings & Interpretation
+
+| Finding | Why it matters |
+|---|---|
+| Four duplicated payment references require review | Reference-level duplication should be investigated before using references as unique transaction identifiers. |
+| 806 account-product combinations have negative net units | These positions require investigation and are excluded from the positive-holdings principal estimate. |
+| 400 customers have saved payment cards | This is the denominator used for saved-card auto-invest adoption. |
+| An opening-wallet ledger is unavailable | Differences between wallet snapshots and transaction movements remain provisional. |
+
+These findings demonstrate why data validation and metric definitions are essential to interpreting financial dashboards.
+
+## Reporting Principles
+
+- **Preserve currency meaning:** Financial amounts remain in NGN; no foreign-exchange conversion is applied.
+- **Distinguish stocks from flows:** Wallet snapshots and transaction movements are interpreted separately.
+- **Separate estimates from realised activity:** Scheduled investments and estimated remaining principal are labelled accordingly.
+- **Document limitations:** Unresolved source issues remain visible rather than being hidden through presentation.
+
+## Repository Guide
+
+| Location | Contents |
+|---|---|
+| [Data](Data) | Original synthetic datasets |
+| [SQL/original](SQL/original) | Source data-loading and exploratory SQL |
+| [SQL/analysis](SQL/analysis) | Organised validation and business-analysis queries |
+| [SQL/reference_only](SQL/reference_only) | Illustrative schema retained for context |
+| [PowerBI](PowerBI) | Dashboard export and reference DAX |
+| [Documentation](Documentation) | Validation results and analytical limitations |
+
+## Reproducing the Analysis
+
+1. Create a new, empty PostgreSQL database.
+2. Review and execute `SQL/original/investment_data_load.sql`.
+3. Run `SQL/analysis/01_eda_and_integrity.sql` to inspect data quality.
+4. Review `SQL/analysis/02_cleaning_and_currency.sql` for standardisation logic.
+5. Run analysis files `03` through `06` for wallet reconciliation, KYC exposure, maturity analysis and auto-invest behaviour.
+6. Run `SQL/analysis/07_use_case_08_dashboard_support.sql` for reporting datasets.
+7. Prepare the Power BI model, establish relationships and create a marked date table.
+8. Use `PowerBI/power_bi_reference_measures.dax` as a reference, adapting table and column names to the model.
+9. Compare results with `Documentation/VALIDATION_RESULTS.md`.
+
+**Database setup:** The loading script contains `DROP TABLE` statements, including `CASCADE`. Execute it only in a dedicated project database.
+
+The standardisation SQL contains demonstration queries; it does not automatically create persistent cleaned tables.
+
+## Scope & Limitations
+
+- The project uses synthetic data and does not represent a production financial institution.
+- Investment principal estimates are not mark-to-market assets under management.
+- Maturity estimates are not contractual cash-flow forecasts.
+- Auto-invest schedules do not establish that payments were executed.
+- The exported dashboards alone do not verify historical monthly AUM, a KYC filter or scheduled refresh.
+- The DAX reference contains documented supporting calculations and is not a direct export of the saved Power BI model.
+
+The illustrative schema in `SQL/reference_only` is not interchangeable with the actual loading script and should not be used to initialise the project database.
+
+## Author
+
+**Victor Ikudaisi**  
+Data Analyst | SQL, Python & Power BI
+
+Developed as part of the **AltSchool Africa School of Data capstone**, demonstrating financial analysis, data validation and business intelligence reporting.
+
+[GitHub](https://github.com/victorikudaisi) ·
+[Email](mailto:abayomivictor61@gmail.com)
